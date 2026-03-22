@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="
+          http://www.sitemaps.org/schemas/sitemap/0.9
+          http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+          http://www.google.com/schemas/sitemap-image/1.1
+          http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--   HIMALAYAN UNTAMED — FULL SEO SITEMAP                 -->
+  <!--   Website  : https://himalayanuntamed.com              -->
+  <!--   Phone    : +91 7439337548                            -->
+  <!--   Email    : getquote@himalayanuntamed.com             -->
+  <!--   Address  : Bagmari Road, Kankurgachhi, Kolkata 700037-->
+  <!--   Facebook : facebook.com/HimalaynUntamed              -->
+  <!--   Instagram: instagram.com/thehimalayanuntamed         -->
+  <!--   YouTube  : youtube.com/@himalayanuntamed             -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 1. HOMEPAGE — Priority 1.0 (Highest)          -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://himalayanuntamed.com/himalayan_logo_transparent.png</image:loc>
+      <image:title>Himalayan Untamed – Best Travel Agency in Kolkata</image:title>
+      <image:caption>Kolkata's #1 Himalayan travel agency for Kashmir, Nepal, Sikkim and Northeast India tours. 4800+ happy travellers. 4.9 star Google rating.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 2. DESTINATIONS SECTION                        -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#destinations</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 3. KASHMIR                                     -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#kashmir</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?q=75&amp;w=800&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Kashmir Tour from Kolkata – Dal Lake Shikara Ride Gulmarg Pahalgam</image:title>
+      <image:caption>Best Kashmir tour package from Kolkata starting Rs 18999. 6 Nights 7 Days. Dal Lake, Gulmarg, Pahalgam. Himalayan Untamed travel agency Kolkata.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 4. NEPAL                                       -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#nepal</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=75&amp;w=800&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Nepal Tour Package from Kolkata – Kathmandu Pokhara Everest Base Camp</image:title>
+      <image:caption>Nepal tour from Kolkata starting Rs 22499. 7 Nights 8 Days. Kathmandu, Pokhara, Everest views. Himalayan Untamed travel agency Kolkata.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 5. SIKKIM                                      -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#sikkim</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1586348943529-beaae6c28db9?q=75&amp;w=800&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Sikkim Tour from Kolkata – Gangtok Lachung Yumthang Zero Point</image:title>
+      <image:caption>Sikkim tour from Kolkata starting Rs 14999. 5 Nights 6 Days. Gangtok, Lachung, Yumthang, Zero Point. Himalayan Untamed.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 6. ARUNACHAL PRADESH                           -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#arunachal</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1625038466573-4da3823c36e1?q=75&amp;w=800&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Arunachal Pradesh Tour from Kolkata – Tawang Monastery Ziro Valley Mechuka</image:title>
+      <image:caption>Arunachal Pradesh tour from Kolkata starting Rs 19999. 6 Nights 7 Days. Tawang, Ziro, Mechuka. ILP permit assistance. Himalayan Untamed.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 7. MEGHALAYA                                   -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#meghalaya</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1634913842025-34f62bf26a62?q=75&amp;w=800&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Meghalaya Tour from Kolkata – Shillong Cherrapunji Living Root Bridge Dawki</image:title>
+      <image:caption>Meghalaya tour from Kolkata starting Rs 12999. Shillong, Cherrapunji, Dawki, living root bridge. Himalayan Untamed.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 8. PACKAGES SECTION                            -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#packages</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.93</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 9. NORTHEAST GRAND CIRCUIT                     -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#northeast</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.87</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1596402184320-417e7178b2cd?q=75&amp;w=600&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Northeast India Grand Circuit Tour from Kolkata – Meghalaya Assam Nagaland Manipur</image:title>
+      <image:caption>Northeast India 4 state grand circuit from Kolkata starting Rs 28999. 9 Nights 10 Days. Himalayan Untamed.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 10. DARJEELING                                 -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#darjeeling</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1544015759-237f13670c5a?q=75&amp;w=600&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Darjeeling Weekend Tour from Kolkata – Toy Train Tiger Hill Tea Gardens Kalimpong</image:title>
+      <image:caption>Darjeeling weekend trip from Kolkata starting Rs 7999. 2 Nights 3 Days. Toy train, Tiger Hill sunrise, tea gardens. Himalayan Untamed.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 11. WHY US                                     -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#why</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 12. FAQ — Google Featured Snippet Gold         -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#faq</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 13. REVIEWS / TESTIMONIALS                     -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#reviews</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- 14. BOOKING / CONTACT                          -->
+  <!-- ══════════════════════════════════════════════ -->
+  <url>
+    <loc>https://himalayanuntamed.com/#booking</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════ -->
+
+  <!-- ══════════════════════════════════════════════ -->
+
+  <!-- ══════════════════════════════════════════════ -->
+
+</urlset>
